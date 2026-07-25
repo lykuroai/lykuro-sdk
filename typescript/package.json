@@ -5,7 +5,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/doragogonet/lykuro-sdk.git",
+    "url": "git+https://github.com/lykuroai/lykuro-sdk.git",
     "directory": "typescript"
   },
   "homepage": "https://www.lykuro.ai",

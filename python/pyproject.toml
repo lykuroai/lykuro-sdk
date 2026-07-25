@@ -14,5 +14,5 @@ keywords = ["lykuro", "llm", "openai", "anthropic", "gateway", "ai"]
 
 [project.urls]
 Homepage = "https://www.lykuro.ai"
-Repository = "https://github.com/doragogonet/lykuro-sdk"
+Repository = "https://github.com/lykuroai/lykuro-sdk"
 Documentation = "https://docs.lykuro.ai"
